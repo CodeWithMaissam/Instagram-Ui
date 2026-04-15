@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "56732838823",
+    "project_id": "insta-ui-a2bb6",
+    "storage_bucket": "insta-ui-a2bb6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:56732838823:android:5d7a431dc51ca586faa482",
+        "android_client_info": {
+          "package_name": "com.example.instagram_ui"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAmiPC1skCw1DU-XRac0aNYMRLKlcOH5IA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
